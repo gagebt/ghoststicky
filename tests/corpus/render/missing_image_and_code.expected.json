@@ -1,0 +1,9 @@
+{
+  "tag_snippets": {
+    "md_h1": ["Display"],
+    "md_missing_image": ["[Image: Missing asset]"],
+    "md_code_inline": ["inline"],
+    "md_code_block": ["print(\"hi\")"]
+  },
+  "image_count": 0
+}

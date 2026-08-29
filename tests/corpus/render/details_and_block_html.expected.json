@@ -1,0 +1,13 @@
+{
+  "tag_snippets": {
+    "md_details_summary": ["Summary"],
+    "md_b": ["Body bold", "HTML bold"]
+  },
+  "link_targets": {
+    "https://html.example": ["HTML link"]
+  },
+  "link_titles": {
+    "https://html.example": "HTML tip"
+  },
+  "details_section_count": 1
+}

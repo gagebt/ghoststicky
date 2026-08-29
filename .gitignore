@@ -1,0 +1,31 @@
+# Note data. Never commit any of this: it is the user's own writing.
+notes*
+daily-backups/
+attachments/
+recovery/
+ghoststicky.log*
+.ghoststicky.instance.*
+
+# Screenshots and probe images land in the working directory during debugging.
+*.png
+
+# Editor and tool backups.
+*.bak
+*.bak-*
+*.orig
+
+# Coverage and test caches.
+.coverage
+coverage-*.json
+htmlcov/
+.pytest_cache/
+.hypothesis/
+
+# Python.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local diagnostic script, not part of the app.
+_sn_diag.py

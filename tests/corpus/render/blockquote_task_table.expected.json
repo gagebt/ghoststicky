@@ -1,0 +1,12 @@
+{
+  "tag_snippets": {
+    "md_quote": ["Quote", "quoted task", "inside"],
+    "md_h2": ["Quote"],
+    "md_b": ["Bold"]
+  },
+  "link_targets": {
+    "https://quote.example": ["inside"],
+    "https://site.example": ["Site"]
+  },
+  "task_target_count": 1
+}

@@ -1,0 +1,10 @@
+{
+  "tag_snippets": {
+    "md_details_summary": ["Launch"]
+  },
+  "link_targets": {
+    "https://docs.example/path": ["Doc"]
+  },
+  "task_target_count": 2,
+  "details_section_count": 1
+}

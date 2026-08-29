@@ -1,0 +1,15 @@
+{
+  "text": "Title\n\nParagraph with bold, italic, gone, and link.",
+  "tag_snippets": {
+    "md_h1": ["Title"],
+    "md_b": ["bold"],
+    "md_i": ["italic"],
+    "md_strike": ["gone"]
+  },
+  "link_targets": {
+    "https://example.com/docs": ["link"]
+  },
+  "link_titles": {
+    "https://example.com/docs": "tip"
+  }
+}

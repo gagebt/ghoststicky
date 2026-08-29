@@ -1,0 +1,11 @@
+{
+  "tag_snippets": {
+    "md_b": ["HTML bold"]
+  },
+  "link_targets": {
+    "https://html-break.example": ["HTML link"]
+  },
+  "link_titles": {
+    "https://html-break.example": "Break tip"
+  }
+}
